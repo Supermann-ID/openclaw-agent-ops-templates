@@ -1,0 +1,16 @@
+{
+  "name": "agent-health-heartbeat",
+  "schedule": "*/30 * * * *",
+  "timezone": "America/Boise",
+  "enabled": false,
+  "agent": "YOUR_AGENT_NAME",
+  "prompt": "Read HEARTBEAT.md if it exists. Run lightweight agent health checks. If nothing needs attention, reply HEARTBEAT_OK.",
+  "delivery": {
+    "channel": "YOUR_CHANNEL",
+    "target": "YOUR_TARGET"
+  },
+  "metadata": {
+    "purpose": "Example only. Replace placeholders before use.",
+    "createdBy": "openclaw-agent-ops-templates"
+  }
+}
